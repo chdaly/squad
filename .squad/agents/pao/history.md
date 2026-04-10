@@ -2,6 +2,17 @@
 
 > Public Affairs Officer
 
+## Team Updates
+
+📌 **2026-04-10: Issue #947 — REPL to Copilot CLI Migration (Completed)**
+- Updated 4 doc files with Copilot CLI guidance (replacing REPL references)
+  - `docs/src/content/docs/cookbook/recipes.md`
+  - `docs/src/content/docs/get-started/installation.md`
+  - `docs/src/content/docs/guide/shell.md`
+  - `docs/src/content/docs/scenarios/ci-cd-integration.md`
+- Parallel work with EECOM on code updates
+- Status: Docs staged, awaiting PR review per user directive
+
 ## Core Context
 
 Docs live in docs/ with blog/, concepts/, cookbook/, getting-started/, guide/, features/, scenarios/ sections. Blog tests use filesystem discovery (dynamic); other sections use hardcoded expected arrays. Microsoft Style Guide enforced: sentence-case headings, active voice, second person, present tense. Docs format: plain markdown, H1 title, experimental warning, "Try this" code blocks, overview, HR, H2 content sections. Scannability framework: paragraphs for narrative, bullets for scannable items, tables for comparisons.

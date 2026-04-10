@@ -2,6 +2,14 @@
 
 > Environmental, Electrical, and Consumables Manager
 
+## Team Updates
+
+📌 **2026-04-10: Issue #947 — REPL to Copilot CLI Migration (Completed)**
+- Replaced deprecated REPL launch message in `init.ts` with Copilot CLI guidance
+- Added changeset: `.changeset/replace-repl-messages.md`
+- Parallel work with PAO on doc updates
+- Status: Code staged, awaiting PR review per user directive
+
 ## Learnings
 
 ### Loop command: second-round review fixes (#767) (2025-07-26)
