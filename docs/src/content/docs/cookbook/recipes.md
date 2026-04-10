@@ -13,13 +13,13 @@ A compact cookbook of prompts, patterns, and power moves. Each recipe is a promp
 
 > "Set up Squad for a new React + Node.js app"
 
-Create a repo, run `squad`, describe your project, and agents assemble a team based on your stack. Say "team" to trigger parallel work from the start. First session is the slowest — after 2–3 sessions, agents know your conventions.
+Create a repo, run `squad init`, then use GitHub Copilot CLI with `copilot --agent squad` — agents assemble a team based on your stack. Say "team" to trigger parallel work from the start. First session is the slowest — after 2–3 sessions, agents know your conventions.
 
 ### Joining Mid-Project
 
 > "This project is already in progress — catch me up on what's been built and what's in the backlog"
 
-Never too late. Run `squad`, describe the project as it is today, and let agents explore the codebase before giving tasks. Feed conventions they can't discover from code alone. After 2–3 sessions, agents are fully up to speed.
+Never too late. Run `squad init`, describe the project as it is today, then use GitHub Copilot CLI with `copilot --agent squad` to let agents explore the codebase before giving tasks. Feed conventions they can't discover from code alone. After 2–3 sessions, agents are fully up to speed.
 
 ### Large Codebase (200K+ Lines)
 

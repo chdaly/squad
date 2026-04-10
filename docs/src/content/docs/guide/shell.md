@@ -310,7 +310,7 @@ squad > @Keaton, when Verbal finishes the auth API, have him route testing to Fe
 ## Using the Shell with VS Code
 
 1. Open an integrated terminal in VS Code
-2. Run `squad` to enter the shell
+2. Use GitHub Copilot CLI with `copilot --agent squad` to interact with your team
 3. Keep it open in a side panel
 4. As you edit code, ask agents to review: `@Fenster, test this component`
 
@@ -332,7 +332,7 @@ squad > @Keaton, route this task to @Verbal and report any blocks
 
 ### Shell Quit Unexpectedly
 
-Run `squad` again to restart. Check `.squad/log/` for error context.
+Start a new GitHub Copilot CLI session with `copilot --agent squad` to reconnect. Check `.squad/log/` for error context.
 
 ---
 

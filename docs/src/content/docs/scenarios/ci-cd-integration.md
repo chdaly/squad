@@ -23,7 +23,7 @@ Ralph (the manager agent) runs via GitHub Actions on event-based triggers:
 
 The workflow is in `.github/workflows/squad-heartbeat.yml` and runs on issue close, PR merge, and manual dispatch (or via `squad watch` for local polling).
 
-**You don't have to do anything** — it's installed automatically (along with 9 other workflows) when you run `squad`.
+**You don't have to do anything** — it's installed automatically (along with 9 other workflows) when you run `squad init`.
 
 ```yaml
 name: Ralph Heartbeat
@@ -165,7 +165,7 @@ Steps 2, 4, 5, 6, 7 are **automated**. You only do steps 3 and 8.
 
 ## 6. Workflow Templates Ship with Squad
 
-When you run `squad`, these workflow templates are installed:
+When you run `squad init`, these workflow templates are installed:
 
 - `.squad/templates/workflows/squad-heartbeat.yml` → Ralph runs every 6 hours
 - `.squad/templates/workflows/copilot-auto-assign.yml` → Triggers Copilot on `go:*` labels
