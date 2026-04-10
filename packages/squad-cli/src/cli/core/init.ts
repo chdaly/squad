@@ -300,7 +300,7 @@ export async function runInit(dest: string, options: RunInitOptions = {}): Promi
 
   if (!isInitNoColor()) await sleep(80);
   console.log();
-  console.log(`${GREEN}${BOLD}Your team is ready.${RESET} Run ${CYAN}${BOLD}squad${RESET} to start.`);
+  console.log(`${GREEN}${BOLD}Your team is ready.${RESET} Use GitHub Copilot CLI with ${CYAN}${BOLD}copilot --agent squad${RESET} to start.`);
   console.log();
 
   // ── Personal squad bridge ───────────────────────────────────────────
